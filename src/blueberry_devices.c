@@ -39,6 +39,7 @@
 //Defines
 //*************************************************************************************
 
+
 //Add message field indeces
 #define ADC_CONFIG_MESSAGE_CONFIG_CHANNEL_INDEX (0)
 #define ADC_CONFIG_MESSAGE_CONFIG_ENABLED_INDEX (1)
@@ -102,6 +103,11 @@
 #define FLASH_PROGRAM_MESSAGE_START_INDEX (20)
 #define FLASH_PROGRAM_MESSAGE_STATE_INDEX (8)
 #define FLASH_PROGRAM_MESSAGE_VERSION_INDEX (12)
+#define GET_MANIFEST_MESSAGE_FROM_PART_INDEX_INDEX (12)
+#define GET_MANIFEST_MESSAGE_LENGTH_INDEX (4)
+#define GET_MANIFEST_MESSAGE_MAX_ORDINAL_INDEX (6)
+#define GET_MANIFEST_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
+#define GET_MANIFEST_MESSAGE_SINCE_CRC_INDEX (8)
 #define GPIO_CONFIG_MESSAGE_LENGTH_INDEX (4)
 #define GPIO_CONFIG_MESSAGE_MAX_ORDINAL_INDEX (6)
 #define GPIO_CONFIG_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
@@ -113,10 +119,49 @@
 #define GPIO_PINS_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
 #define GPIO_PINS_MESSAGE_PORT_INDEX (0)
 #define GPIO_PINS_MESSAGE_PORT_PLACEHOLDER_INDEX (8)
+#define I2C_TRANSACTION_MESSAGE_I_2C_ADDR_INDEX (9)
+#define I2C_TRANSACTION_MESSAGE_I_2C_DEV_INDEX (8)
+#define I2C_TRANSACTION_MESSAGE_LENGTH_INDEX (4)
+#define I2C_TRANSACTION_MESSAGE_MAX_ORDINAL_INDEX (6)
+#define I2C_TRANSACTION_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
+#define I2C_TRANSACTION_MESSAGE_NUM_RX_BYTES_INDEX (12)
+#define I2C_TRANSACTION_MESSAGE_NUM_TX_BYTES_INDEX (10)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_INDEX (0)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX (20)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX (16)
 #define ID_MESSAGE_ID_INDEX (8)
 #define ID_MESSAGE_LENGTH_INDEX (4)
 #define ID_MESSAGE_MAX_ORDINAL_INDEX (6)
 #define ID_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
+#define MANIFEST_PART_MESSAGE_ENTRIES_EXPECTED_HZ_INDEX (8)
+#define MANIFEST_PART_MESSAGE_ENTRIES_KIND_INDEX (0)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MAX_VALUE_INDEX (96)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MESSAGE_KEY_INDEX (4)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MIN_VALUE_INDEX (92)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MODULE_KEY_INDEX (2)
+#define MANIFEST_PART_MESSAGE_ENTRIES_NAME_INDEX (12)
+#define MANIFEST_PART_MESSAGE_ENTRIES_PERIPHERAL_ID_INDEX (10)
+#define MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX (16)
+#define MANIFEST_PART_MESSAGE_ENTRIES_RESPONSE_KEY_INDEX (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_TYPE_REF_INDEX (100)
+#define MANIFEST_PART_MESSAGE_ENTRIES_UNIT_INDEX (76)
+#define MANIFEST_PART_MESSAGE_ENTRIES_VAR_FLAGS_INDEX (1)
+#define MANIFEST_PART_MESSAGE_LENGTH_INDEX (4)
+#define MANIFEST_PART_MESSAGE_MANIFEST_CRC_INDEX (12)
+#define MANIFEST_PART_MESSAGE_MAX_ORDINAL_INDEX (6)
+#define MANIFEST_PART_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
+#define MANIFEST_PART_MESSAGE_PART_INDEX_INDEX (8)
+#define MANIFEST_PART_MESSAGE_TOTAL_PARTS_INDEX (10)
+#define MANIFEST_SUMMARY_MESSAGE_BUILDER_COUNT_INDEX (16)
+#define MANIFEST_SUMMARY_MESSAGE_LENGTH_INDEX (4)
+#define MANIFEST_SUMMARY_MESSAGE_MANIFEST_CRC_INDEX (12)
+#define MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL_INDEX (6)
+#define MANIFEST_SUMMARY_MESSAGE_MODULE_MESSAGE_KEY_INDEX (0)
+#define MANIFEST_SUMMARY_MESSAGE_PARSER_COUNT_INDEX (18)
+#define MANIFEST_SUMMARY_MESSAGE_PERIPHERAL_COUNT_INDEX (20)
+#define MANIFEST_SUMMARY_MESSAGE_SCHEMA_VERSION_INDEX (8)
+#define MANIFEST_SUMMARY_MESSAGE_TOTAL_PARTS_INDEX (10)
+#define MANIFEST_SUMMARY_MESSAGE_VARIABLE_COUNT_INDEX (22)
 #define OSCOPE_CONFIG_MESSAGE_HOLDOFF_INDEX (20)
 #define OSCOPE_CONFIG_MESSAGE_LENGTH_INDEX (4)
 #define OSCOPE_CONFIG_MESSAGE_MAX_ORDINAL_INDEX (6)
@@ -244,6 +289,11 @@
 #define FLASH_PROGRAM_MESSAGE_START_ORDINAL (6)
 #define FLASH_PROGRAM_MESSAGE_STATE_ORDINAL (3)
 #define FLASH_PROGRAM_MESSAGE_VERSION_ORDINAL (4)
+#define GET_MANIFEST_MESSAGE_FROM_PART_INDEX_ORDINAL (4)
+#define GET_MANIFEST_MESSAGE_LENGTH_ORDINAL (1)
+#define GET_MANIFEST_MESSAGE_MAX_ORDINAL_ORDINAL (2)
+#define GET_MANIFEST_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
+#define GET_MANIFEST_MESSAGE_SINCE_CRC_ORDINAL (3)
 #define GPIO_CONFIG_MESSAGE_LENGTH_ORDINAL (1)
 #define GPIO_CONFIG_MESSAGE_MAX_ORDINAL_ORDINAL (2)
 #define GPIO_CONFIG_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
@@ -254,10 +304,48 @@
 #define GPIO_PINS_MESSAGE_MAX_ORDINAL_ORDINAL (2)
 #define GPIO_PINS_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
 #define GPIO_PINS_MESSAGE_PORT_PLACEHOLDER_ORDINAL (3)
+#define I2C_TRANSACTION_MESSAGE_I_2C_ADDR_ORDINAL (4)
+#define I2C_TRANSACTION_MESSAGE_I_2C_DEV_ORDINAL (3)
+#define I2C_TRANSACTION_MESSAGE_LENGTH_ORDINAL (1)
+#define I2C_TRANSACTION_MESSAGE_MAX_ORDINAL_ORDINAL (2)
+#define I2C_TRANSACTION_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
+#define I2C_TRANSACTION_MESSAGE_NUM_RX_BYTES_ORDINAL (6)
+#define I2C_TRANSACTION_MESSAGE_NUM_TX_BYTES_ORDINAL (5)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_ORDINAL (8)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_ID_ORDINAL (7)
 #define ID_MESSAGE_ID_ORDINAL (3)
 #define ID_MESSAGE_LENGTH_ORDINAL (1)
 #define ID_MESSAGE_MAX_ORDINAL_ORDINAL (2)
 #define ID_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
+#define MANIFEST_PART_MESSAGE_ENTRIES_EXPECTED_HZ_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_KIND_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MAX_VALUE_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MESSAGE_KEY_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MIN_VALUE_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_MODULE_KEY_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_NAME_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_PERIPHERAL_ID_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_RESPONSE_KEY_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_TYPE_REF_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_UNIT_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_ENTRIES_VAR_FLAGS_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_LENGTH_ORDINAL (1)
+#define MANIFEST_PART_MESSAGE_MANIFEST_CRC_ORDINAL (5)
+#define MANIFEST_PART_MESSAGE_MAX_ORDINAL_ORDINAL (2)
+#define MANIFEST_PART_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
+#define MANIFEST_PART_MESSAGE_PART_INDEX_ORDINAL (3)
+#define MANIFEST_PART_MESSAGE_TOTAL_PARTS_ORDINAL (4)
+#define MANIFEST_SUMMARY_MESSAGE_BUILDER_COUNT_ORDINAL (6)
+#define MANIFEST_SUMMARY_MESSAGE_LENGTH_ORDINAL (1)
+#define MANIFEST_SUMMARY_MESSAGE_MANIFEST_CRC_ORDINAL (4)
+#define MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL_ORDINAL (2)
+#define MANIFEST_SUMMARY_MESSAGE_MODULE_MESSAGE_KEY_ORDINAL (0)
+#define MANIFEST_SUMMARY_MESSAGE_PARSER_COUNT_ORDINAL (7)
+#define MANIFEST_SUMMARY_MESSAGE_PERIPHERAL_COUNT_ORDINAL (8)
+#define MANIFEST_SUMMARY_MESSAGE_SCHEMA_VERSION_ORDINAL (3)
+#define MANIFEST_SUMMARY_MESSAGE_TOTAL_PARTS_ORDINAL (5)
+#define MANIFEST_SUMMARY_MESSAGE_VARIABLE_COUNT_ORDINAL (9)
 #define OSCOPE_CONFIG_MESSAGE_HOLDOFF_ORDINAL (6)
 #define OSCOPE_CONFIG_MESSAGE_LENGTH_ORDINAL (1)
 #define OSCOPE_CONFIG_MESSAGE_MAX_ORDINAL_ORDINAL (2)
@@ -333,12 +421,20 @@
 #define FEEDBACK_MESSAGE_MODULE_MESSAGE_KEY (0x42444d78)
 #define FLASH_PROGRAM_MESSAGE_MAX_ORDINAL (9)
 #define FLASH_PROGRAM_MESSAGE_MODULE_MESSAGE_KEY (0x4244d12c)
+#define GET_MANIFEST_MESSAGE_MAX_ORDINAL (4)
+#define GET_MANIFEST_MESSAGE_MODULE_MESSAGE_KEY (0x42449101)
 #define GPIO_CONFIG_MESSAGE_MAX_ORDINAL (3)
 #define GPIO_CONFIG_MESSAGE_MODULE_MESSAGE_KEY (0x4244d14e)
 #define GPIO_PINS_MESSAGE_MAX_ORDINAL (3)
 #define GPIO_PINS_MESSAGE_MODULE_MESSAGE_KEY (0x424471ef)
+#define I2C_TRANSACTION_MESSAGE_MAX_ORDINAL (8)
+#define I2C_TRANSACTION_MESSAGE_MODULE_MESSAGE_KEY (0x424426ed)
 #define ID_MESSAGE_MAX_ORDINAL (3)
 #define ID_MESSAGE_MODULE_MESSAGE_KEY (0x42448ca5)
+#define MANIFEST_PART_MESSAGE_MAX_ORDINAL (6)
+#define MANIFEST_PART_MESSAGE_MODULE_MESSAGE_KEY (0x42449102)
+#define MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL (9)
+#define MANIFEST_SUMMARY_MESSAGE_MODULE_MESSAGE_KEY (0x42449100)
 #define OSCOPE_CONFIG_MESSAGE_MAX_ORDINAL (8)
 #define OSCOPE_CONFIG_MESSAGE_MODULE_MESSAGE_KEY (0x42447e1d)
 #define OSCOPE_DATA_MESSAGE_MAX_ORDINAL (8)
@@ -373,6 +469,8 @@
 #define FLASH_PROGRAM_MESSAGE_DATA_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (4)
 #define GPIO_CONFIG_MESSAGE_PIN_CONFIGS_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (2)
 #define GPIO_PINS_MESSAGE_PORT_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (2)
+#define I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (4)
+#define MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (132)
 #define OSCOPE_DATA_MESSAGE_DATA_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (1)
 #define SPI_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (4)
 #define THERMISTOR_CONFIG_MESSAGE_CONFIG_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT (20)
@@ -384,9 +482,13 @@
 #define APP_DATA_MESSAGE_LENGTH (12)
 #define FEEDBACK_MESSAGE_LENGTH (20)
 #define FLASH_PROGRAM_MESSAGE_LENGTH (36)
+#define GET_MANIFEST_MESSAGE_LENGTH (16)
 #define GPIO_CONFIG_MESSAGE_LENGTH (12)
 #define GPIO_PINS_MESSAGE_LENGTH (12)
+#define I2C_TRANSACTION_MESSAGE_LENGTH (24)
 #define ID_MESSAGE_LENGTH (12)
+#define MANIFEST_PART_MESSAGE_LENGTH (20)
+#define MANIFEST_SUMMARY_MESSAGE_LENGTH (24)
 #define OSCOPE_CONFIG_MESSAGE_LENGTH (24)
 #define OSCOPE_DATA_MESSAGE_LENGTH (28)
 #define SPI_TRANSACTION_MESSAGE_LENGTH (24)
@@ -401,23 +503,30 @@
 //*************************************************************************************
 
 
+
 //*************************************************************************************
 //Variables
 //*************************************************************************************
+
 
 
 //*************************************************************************************
 //Topic String Constants
 //*************************************************************************************
 
+
 const char ADC_CONFIG_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/adc-config";
 const char ADC_DATA_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/adc-data";
 const char APP_DATA_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/app-data";
 const char FEEDBACK_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/feedback";
 const char FLASH_PROGRAM_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/flash_program";
+const char GET_MANIFEST_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/get-manifest";
 const char GPIO_CONFIG_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/gpio-pin-config";
 const char GPIO_PINS_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/gpio-pins";
+const char I2C_TRANSACTION_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/i2c-transaction";
 const char ID_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/id";
+const char MANIFEST_PART_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/manifest-part";
+const char MANIFEST_SUMMARY_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/manifest-summary";
 const char OSCOPE_CONFIG_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/oscope-config";
 const char OSCOPE_DATA_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/oscope-data";
 const char SPI_TRANSACTION_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/spi-transaction";
@@ -432,9 +541,11 @@ const char WHOS_THERE_MESSAGE_TOPIC[] = "blueberry/devices/\x81/\x80/whos-there"
 //*************************************************************************************
 
 
+
 //*************************************************************************************
 //Source
 //*************************************************************************************
+
 
 /**
  * Adds a Adc Config Message to the end of the current buffer
@@ -617,10 +728,7 @@ void setAdcConfigMessageConfigOffset(Bb * buf, BbBlock msg , uint32_t i0, float 
 	setBbFloat32(buf, msg, i, offset);
 }
 /**
- * A function to initialize a Adc Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Config Sequence
  */
 void initAdcConfigMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -633,10 +741,7 @@ void initAdcConfigMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Adc Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Config Sequence
  */
 uint32_t getAdcConfigMessageConfigSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -708,10 +813,7 @@ void setAdcDataMessageDataData(Bb * buf, BbBlock msg , uint32_t i0, float data){
 	setBbFloat32(buf, msg, i, data);
 }
 /**
- * A function to initialize a Adc Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Data Sequence
  */
 void initAdcDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -724,10 +826,7 @@ void initAdcDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Adc Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Data Sequence
  */
 uint32_t getAdcDataMessageDataSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -799,11 +898,7 @@ void setAppDataMessageFloats(Bb * buf, BbBlock msg , uint32_t i0, float floats){
 	setBbFloat32(buf, msg, i, floats);
 }
 /**
- * A function to initialize a Float Sequence
- * a handy sequence of 32-bit floats. This is like an array but variable length
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Floats Sequence
  */
 void initAppDataMessageFloats(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -816,11 +911,7 @@ void initAppDataMessageFloats(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Float Sequence
- * a handy sequence of 32-bit floats. This is like an array but variable length
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Floats Sequence
  */
 uint32_t getAppDataMessageFloatsSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -865,10 +956,10 @@ bool isFeedbackMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the channel field
- * the channel to configure
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the channel to configure
  */
 uint8_t getFeedbackMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -879,11 +970,11 @@ uint8_t getFeedbackMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the channel field
- * the channel to configure
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param channel - the channel to configure
+ * @param channel
+ * the channel to configure
  */
 void setFeedbackMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_t channel){
 	uint16_t i = 0;
@@ -897,9 +988,6 @@ void setFeedbackMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_
 }
 /**
  * A getter for the unit field
- * A selection of units for the setpoint.
- * Mostly just to select between angular units and units that do not loop
- * For now this is not inteded to stray beyond SI
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
@@ -913,15 +1001,10 @@ UnitEnum getFeedbackMessageConfigUnit(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the unit field
- * A selection of units for the setpoint.
- * Mostly just to select between angular units and units that do not loop
- * For now this is not inteded to stray beyond SI
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param unit - A selection of units for the setpoint.
- * Mostly just to select between angular units and units that do not loop
- * For now this is not inteded to stray beyond SI
+ * @param unit
  */
 void setFeedbackMessageConfigUnit(Bb * buf, BbBlock msg , uint32_t i0, UnitEnum unit){
 	uint16_t i = 0;
@@ -935,10 +1018,10 @@ void setFeedbackMessageConfigUnit(Bb * buf, BbBlock msg , uint32_t i0, UnitEnum 
 }
 /**
  * A getter for the enable field
- * enable this channel
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * enable this channel
  */
 bool isFeedbackMessageConfigEnable(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -949,11 +1032,11 @@ bool isFeedbackMessageConfigEnable(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the enable field
- * enable this channel
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param enable - enable this channel
+ * @param enable
+ * enable this channel
  */
 void setFeedbackMessageConfigEnable(Bb * buf, BbBlock msg , uint32_t i0, bool enable){
 	uint16_t i = 0;
@@ -1087,7 +1170,6 @@ void setFeedbackMessageConfigMaxOutput(Bb * buf, BbBlock msg , uint32_t i0, floa
 }
 /**
  * A getter for the inputType field
- * Defines where the feedback controller should get its input from
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
@@ -1101,11 +1183,10 @@ PlumbingTypeEnum getFeedbackMessageConfigInputType(Bb * buf, BbBlock msg , uint3
 }
 /**
  * A setter for the inputType field
- * Defines where the feedback controller should get its input from
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param inputType - Defines where the feedback controller should get its input from
+ * @param inputType
  */
 void setFeedbackMessageConfigInputType(Bb * buf, BbBlock msg , uint32_t i0, PlumbingTypeEnum inputType){
 	uint16_t i = 0;
@@ -1119,7 +1200,6 @@ void setFeedbackMessageConfigInputType(Bb * buf, BbBlock msg , uint32_t i0, Plum
 }
 /**
  * A getter for the outputType field
- * Defines where the feedback controller should get its input from
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
@@ -1133,11 +1213,10 @@ PlumbingTypeEnum getFeedbackMessageConfigOutputType(Bb * buf, BbBlock msg , uint
 }
 /**
  * A setter for the outputType field
- * Defines where the feedback controller should get its input from
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param outputType - Defines where the feedback controller should get its input from
+ * @param outputType
  */
 void setFeedbackMessageConfigOutputType(Bb * buf, BbBlock msg , uint32_t i0, PlumbingTypeEnum outputType){
 	uint16_t i = 0;
@@ -1151,10 +1230,10 @@ void setFeedbackMessageConfigOutputType(Bb * buf, BbBlock msg , uint32_t i0, Plu
 }
 /**
  * A getter for the inputChannel field
- * selects the channel to get the input from of the type specified in the inputType field, only if channel number makes sense
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * selects the channel to get the input from of the type specified in the inputType field, only if channel number makes sense
  */
 uint8_t getFeedbackMessageConfigInputChannel(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1165,11 +1244,11 @@ uint8_t getFeedbackMessageConfigInputChannel(Bb * buf, BbBlock msg , uint32_t i0
 }
 /**
  * A setter for the inputChannel field
- * selects the channel to get the input from of the type specified in the inputType field, only if channel number makes sense
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param inputChannel - selects the channel to get the input from of the type specified in the inputType field, only if channel number makes sense
+ * @param inputChannel
+ * selects the channel to get the input from of the type specified in the inputType field, only if channel number makes sense
  */
 void setFeedbackMessageConfigInputChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_t inputChannel){
 	uint16_t i = 0;
@@ -1362,11 +1441,36 @@ void setFeedbackMessageConfigD2(Bb * buf, BbBlock msg , uint32_t i0, float d2){
 	setBbFloat32(buf, msg, i, d2);
 }
 /**
+ * A function to initialize a Config Sequence
+ */
+void initFeedbackMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
+	uint16_t i = 0;
+	i += FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	uint32_t bs = FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
+	initBbSequence(buf, msg, i, bs, n);
+}
+/**
+ * Gets the defined length of a sequence Config Sequence
+ */
+uint32_t getFeedbackMessageConfigSequenceLength(Bb * buf, BbBlock msg){
+	uint16_t i = 0;
+	i += FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	return getBbSequenceLength(buf, msg, i);
+}
+/**
  * A getter for the channel field
- * the feedback channel that this payload is to update the trajectories of
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
+ * the feedback channel that this payload is to update the trajectories of
  */
 uint8_t getFeedbackMessageTrajectoriesChannel(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1377,11 +1481,11 @@ uint8_t getFeedbackMessageTrajectoriesChannel(Bb * buf, BbBlock msg , uint32_t i
 }
 /**
  * A setter for the channel field
- * the feedback channel that this payload is to update the trajectories of
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
- * @param channel - the feedback channel that this payload is to update the trajectories of
+ * @param channel
+ * the feedback channel that this payload is to update the trajectories of
  */
 void setFeedbackMessageTrajectoriesChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_t channel){
 	uint16_t i = 0;
@@ -1395,10 +1499,10 @@ void setFeedbackMessageTrajectoriesChannel(Bb * buf, BbBlock msg , uint32_t i0, 
 }
 /**
  * A getter for the setpoint field
- * the target value that the feedback controller should achieve
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
+ * the target value that the feedback controller should achieve
  */
 float getFeedbackMessageTrajectoriesSetpoint(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1409,11 +1513,11 @@ float getFeedbackMessageTrajectoriesSetpoint(Bb * buf, BbBlock msg , uint32_t i0
 }
 /**
  * A setter for the setpoint field
- * the target value that the feedback controller should achieve
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
- * @param setpoint - the target value that the feedback controller should achieve
+ * @param setpoint
+ * the target value that the feedback controller should achieve
  */
 void setFeedbackMessageTrajectoriesSetpoint(Bb * buf, BbBlock msg , uint32_t i0, float setpoint){
 	uint16_t i = 0;
@@ -1427,10 +1531,10 @@ void setFeedbackMessageTrajectoriesSetpoint(Bb * buf, BbBlock msg , uint32_t i0,
 }
 /**
  * A getter for the setpointRate field
- * the target rate of setpoint change that should be achieved when the setpoint is achieved
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
+ * the target rate of setpoint change that should be achieved when the setpoint is achieved
  */
 float getFeedbackMessageTrajectoriesSetpointRate(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1441,11 +1545,11 @@ float getFeedbackMessageTrajectoriesSetpointRate(Bb * buf, BbBlock msg , uint32_
 }
 /**
  * A setter for the setpointRate field
- * the target rate of setpoint change that should be achieved when the setpoint is achieved
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
- * @param setpointRate - the target rate of setpoint change that should be achieved when the setpoint is achieved
+ * @param setpointRate
+ * the target rate of setpoint change that should be achieved when the setpoint is achieved
  */
 void setFeedbackMessageTrajectoriesSetpointRate(Bb * buf, BbBlock msg , uint32_t i0, float setpointRate){
 	uint16_t i = 0;
@@ -1459,10 +1563,10 @@ void setFeedbackMessageTrajectoriesSetpointRate(Bb * buf, BbBlock msg , uint32_t
 }
 /**
  * A getter for the time field
- * the time by which the setpoint and setpoint rate should be acheived. This is in milliseconds of "host time"
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
+ * the time by which the setpoint and setpoint rate should be acheived. This is in milliseconds of "host time"
  */
 uint32_t getFeedbackMessageTrajectoriesTime(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1473,11 +1577,11 @@ uint32_t getFeedbackMessageTrajectoriesTime(Bb * buf, BbBlock msg , uint32_t i0)
 }
 /**
  * A setter for the time field
- * the time by which the setpoint and setpoint rate should be acheived. This is in milliseconds of "host time"
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of trajectories sequence.
- * @param time - the time by which the setpoint and setpoint rate should be acheived. This is in milliseconds of "host time"
+ * @param time
+ * the time by which the setpoint and setpoint rate should be acheived. This is in milliseconds of "host time"
  */
 void setFeedbackMessageTrajectoriesTime(Bb * buf, BbBlock msg , uint32_t i0, uint32_t time){
 	uint16_t i = 0;
@@ -1488,6 +1592,31 @@ void setFeedbackMessageTrajectoriesTime(Bb * buf, BbBlock msg , uint32_t i0, uin
 		return;//bail because a sequence was not initialized
 	}
 	setBbUint32(buf, msg, i, time);
+}
+/**
+ * A function to initialize a Trajectories Sequence
+ */
+void initFeedbackMessageTrajectories(Bb * buf, BbBlock msg, uint32_t n){
+	uint16_t i = 0;
+	i += FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	uint32_t bs = FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
+	initBbSequence(buf, msg, i, bs, n);
+}
+/**
+ * Gets the defined length of a sequence Trajectories Sequence
+ */
+uint32_t getFeedbackMessageTrajectoriesSequenceLength(Bb * buf, BbBlock msg){
+	uint16_t i = 0;
+	i += FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	return getBbSequenceLength(buf, msg, i);
 }
 /**
  * A getter for the channel field
@@ -1611,10 +1740,10 @@ void setFeedbackMessageResponseOutput(Bb * buf, BbBlock msg , uint32_t i0, float
 }
 /**
  * A getter for the queueLength field
- * the number of items in the queue
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of response sequence.
+ * the number of items in the queue
  */
 uint8_t getFeedbackMessageResponseQueueLength(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1625,11 +1754,11 @@ uint8_t getFeedbackMessageResponseQueueLength(Bb * buf, BbBlock msg , uint32_t i
 }
 /**
  * A setter for the queueLength field
- * the number of items in the queue
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of response sequence.
- * @param queueLength - the number of items in the queue
+ * @param queueLength
+ * the number of items in the queue
  */
 void setFeedbackMessageResponseQueueLength(Bb * buf, BbBlock msg , uint32_t i0, uint8_t queueLength){
 	uint16_t i = 0;
@@ -1643,10 +1772,10 @@ void setFeedbackMessageResponseQueueLength(Bb * buf, BbBlock msg , uint32_t i0, 
 }
 /**
  * A getter for the endTime field
- * the time when the last trajectory in the queue will end
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of response sequence.
+ * the time when the last trajectory in the queue will end
  */
 uint32_t getFeedbackMessageResponseEndTime(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -1657,11 +1786,11 @@ uint32_t getFeedbackMessageResponseEndTime(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the endTime field
- * the time when the last trajectory in the queue will end
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of response sequence.
- * @param endTime - the time when the last trajectory in the queue will end
+ * @param endTime
+ * the time when the last trajectory in the queue will end
  */
 void setFeedbackMessageResponseEndTime(Bb * buf, BbBlock msg , uint32_t i0, uint32_t endTime){
 	uint16_t i = 0;
@@ -1674,72 +1803,7 @@ void setFeedbackMessageResponseEndTime(Bb * buf, BbBlock msg , uint32_t i0, uint
 	setBbUint32(buf, msg, i, endTime);
 }
 /**
- * A function to initialize a Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
- */
-void initFeedbackMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
-	uint16_t i = 0;
-	i += FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_INDEX;
-	if(isBbBlockInvalid(i)){
-		return;//bail because a sequence was not initialized
-	}
-	//i is now the index of this sequence field header
-	uint32_t bs = FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
-	initBbSequence(buf, msg, i, bs, n);
-}
-/**
- * Gets the defined length of a sequence Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
- */
-uint32_t getFeedbackMessageConfigSequenceLength(Bb * buf, BbBlock msg){
-	uint16_t i = 0;
-	i += FEEDBACK_MESSAGE_CONFIG_PLACEHOLDER_INDEX;
-	if(isBbBlockInvalid(i)){
-		return 0;//bail because a sequence was not initialized
-	}
-	//i is now the index of this sequence field header
-	return getBbSequenceLength(buf, msg, i);
-}
-/**
- * A function to initialize a Trajectory Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
- */
-void initFeedbackMessageTrajectories(Bb * buf, BbBlock msg, uint32_t n){
-	uint16_t i = 0;
-	i += FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_INDEX;
-	if(isBbBlockInvalid(i)){
-		return;//bail because a sequence was not initialized
-	}
-	//i is now the index of this sequence field header
-	uint32_t bs = FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
-	initBbSequence(buf, msg, i, bs, n);
-}
-/**
- * Gets the defined length of a sequence Trajectory Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
- */
-uint32_t getFeedbackMessageTrajectoriesSequenceLength(Bb * buf, BbBlock msg){
-	uint16_t i = 0;
-	i += FEEDBACK_MESSAGE_TRAJECTORIES_PLACEHOLDER_INDEX;
-	if(isBbBlockInvalid(i)){
-		return 0;//bail because a sequence was not initialized
-	}
-	//i is now the index of this sequence field header
-	return getBbSequenceLength(buf, msg, i);
-}
-/**
  * A function to initialize a Response Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
  */
 void initFeedbackMessageResponse(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -1753,9 +1817,6 @@ void initFeedbackMessageResponse(Bb * buf, BbBlock msg, uint32_t n){
 }
 /**
  * Gets the defined length of a sequence Response Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
  */
 uint32_t getFeedbackMessageResponseSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -1810,8 +1871,6 @@ bool isFlashProgramMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the state field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 FlashProgramStateEnum getFlashProgramMessageState(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1826,8 +1885,6 @@ bool isFlashProgramMessageStatePresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the version field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getFlashProgramMessageVersion(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1843,8 +1900,6 @@ bool isFlashProgramMessageVersionPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the crc field
  * a crc of the words sent so far. This is an ethernet CRC-32
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getFlashProgramMessageCrc(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1861,8 +1916,6 @@ bool isFlashProgramMessageCrcPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the start field
  * the number of words transferred so far, and the start index of the next array of data. Peripherals will indicate the total words that have passed CRC here.
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getFlashProgramMessageStart(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1879,8 +1932,6 @@ bool isFlashProgramMessageStartPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the end field
  * the number of words that will have been transferred after the following array. This is also the index of the first element of the array after this one. Peripherals will indicate the total number of words received here.
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getFlashProgramMessageEnd(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1897,8 +1948,6 @@ bool isFlashProgramMessageEndPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the count field
  * the total number of words that will be transferred. When count equals total length then the transfer is complete
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getFlashProgramMessageCount(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -1943,12 +1992,7 @@ void setFlashProgramMessageData(Bb * buf, BbBlock msg , uint32_t i0, uint32_t da
 	setBbUint32(buf, msg, i, data);
 }
 /**
- * A function to initialize a Flash Program Sequence
- * an array of 32 bit words of data. A series of these payloads sent over time will make up the total new firmware
- * the data corresponds to the words to write to flash
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Data Sequence
  */
 void initFlashProgramMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -1961,12 +2005,7 @@ void initFlashProgramMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Flash Program Sequence
- * an array of 32 bit words of data. A series of these payloads sent over time will make up the total new firmware
- * the data corresponds to the words to write to flash
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Data Sequence
  */
 uint32_t getFlashProgramMessageDataSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -1976,6 +2015,71 @@ uint32_t getFlashProgramMessageDataSequenceLength(Bb * buf, BbBlock msg){
 	}
 	//i is now the index of this sequence field header
 	return getBbSequenceLength(buf, msg, i);
+}
+/**
+ * Adds a Get Manifest Message to the end of the current buffer
+ * Host -> device: request the manifest stream.
+ * @param buf - the message buffer to add the message to
+ * @param sinceCrc - 0 = always, else only resend if crc changed
+ * @param fromPartIndex - resume support
+ * @returns - the index of the new message.
+ */
+BbBlock addGetManifestMessage(Bb * buf, uint32_t sinceCrc, uint16_t fromPartIndex){
+	BbBlock msg = buf->length;
+	//Extend buffer to include the main message body before writing it
+	buf->length = msg + GET_MANIFEST_MESSAGE_LENGTH;
+	setBbUint32(buf, msg, GET_MANIFEST_MESSAGE_MODULE_MESSAGE_KEY_INDEX, GET_MANIFEST_MESSAGE_MODULE_MESSAGE_KEY);
+	setBbUint16(buf, msg, GET_MANIFEST_MESSAGE_LENGTH_INDEX, GET_MANIFEST_MESSAGE_LENGTH/4);//length field is measured in 4-byte words
+	setBbUint8(buf, msg, GET_MANIFEST_MESSAGE_MAX_ORDINAL_INDEX, GET_MANIFEST_MESSAGE_MAX_ORDINAL);
+	setBbUint32(buf, msg, GET_MANIFEST_MESSAGE_SINCE_CRC_INDEX, sinceCrc);
+	setBbUint16(buf, msg, GET_MANIFEST_MESSAGE_FROM_PART_INDEX_INDEX, fromPartIndex);
+	return msg;
+}
+/**
+ * Tests if the current message has no fields present.
+ * Host -> device: request the manifest stream.
+ */
+bool isGetManifestMessageEmpty(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
+}
+/**
+ * Tests if the current message has all defined fields present.
+ * Host -> device: request the manifest stream.
+ */
+bool isGetManifestMessageFull(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) >= GET_MANIFEST_MESSAGE_MAX_ORDINAL;
+}
+/**
+ * A getter for the sinceCrc field
+ * 0 = always, else only resend if crc changed
+ */
+uint32_t getGetManifestMessageSinceCrc(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += GET_MANIFEST_MESSAGE_SINCE_CRC_INDEX;
+	return getBbUint32(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the sinceCrc field
+ * 0 = always, else only resend if crc changed
+ */
+bool isGetManifestMessageSinceCrcPresent(Bb * buf, BbBlock msg ){
+	return GET_MANIFEST_MESSAGE_SINCE_CRC_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the fromPartIndex field
+ * resume support
+ */
+uint16_t getGetManifestMessageFromPartIndex(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += GET_MANIFEST_MESSAGE_FROM_PART_INDEX_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the fromPartIndex field
+ * resume support
+ */
+bool isGetManifestMessageFromPartIndexPresent(Bb * buf, BbBlock msg ){
+	return GET_MANIFEST_MESSAGE_FROM_PART_INDEX_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * Adds a Gpio Config Message to the end of the current buffer
@@ -2009,10 +2113,10 @@ bool isGpioConfigMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the pin field
- * this is formed from the Port in the top nibble and the pin in the least significant nibble
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of pinConfigs sequence.
+ * this is formed from the Port in the top nibble and the pin in the least significant nibble
  */
 uint8_t getGpioConfigMessagePinConfigsPin(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2023,11 +2127,11 @@ uint8_t getGpioConfigMessagePinConfigsPin(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the pin field
- * this is formed from the Port in the top nibble and the pin in the least significant nibble
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of pinConfigs sequence.
- * @param pin - this is formed from the Port in the top nibble and the pin in the least significant nibble
+ * @param pin
+ * this is formed from the Port in the top nibble and the pin in the least significant nibble
  */
 void setGpioConfigMessagePinConfigsPin(Bb * buf, BbBlock msg , uint32_t i0, uint8_t pin){
 	uint16_t i = 0;
@@ -2044,6 +2148,7 @@ void setGpioConfigMessagePinConfigsPin(Bb * buf, BbBlock msg , uint32_t i0, uint
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of pinConfigs sequence.
+ * the direction to set this pin
  */
 GpioDirEnum getGpioConfigMessagePinConfigsDir(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2058,6 +2163,7 @@ GpioDirEnum getGpioConfigMessagePinConfigsDir(Bb * buf, BbBlock msg , uint32_t i
  * @param msg - the index of the start of the message
  * @param i0 - index of pinConfigs sequence.
  * @param dir
+ * the direction to set this pin
  */
 void setGpioConfigMessagePinConfigsDir(Bb * buf, BbBlock msg , uint32_t i0, GpioDirEnum dir){
 	uint16_t i = 0;
@@ -2070,10 +2176,7 @@ void setGpioConfigMessagePinConfigsDir(Bb * buf, BbBlock msg , uint32_t i0, Gpio
 	setBbUint8(buf, msg, i, dir);
 }
 /**
- * A function to initialize a Gpio Pin Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Pin Configs Sequence
  */
 void initGpioConfigMessagePinConfigs(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -2086,10 +2189,7 @@ void initGpioConfigMessagePinConfigs(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Gpio Pin Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Pin Configs Sequence
  */
 uint32_t getGpioConfigMessagePinConfigsSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -2103,7 +2203,7 @@ uint32_t getGpioConfigMessagePinConfigsSequenceLength(Bb * buf, BbBlock msg){
 /**
  * Adds a Gpio Pins Message to the end of the current buffer
  * A message to convey the digital values of each GPIO pin
- * Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
+Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
  * @param buf - the message buffer to add the message to
  * @returns - the index of the new message.
  */
@@ -2120,7 +2220,7 @@ BbBlock addGpioPinsMessage(Bb * buf){
 /**
  * Tests if the current message has no fields present.
  * A message to convey the digital values of each GPIO pin
- * Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
+Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
  */
 bool isGpioPinsMessageEmpty(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
@@ -2128,7 +2228,7 @@ bool isGpioPinsMessageEmpty(Bb * buf, BbBlock msg){
 /**
  * Tests if the current message has all defined fields present.
  * A message to convey the digital values of each GPIO pin
- * Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
+Each element in the sequence is the pin values of a port: Port A, Port B ... Port N
  */
 bool isGpioPinsMessageFull(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) >= GPIO_PINS_MESSAGE_MAX_ORDINAL;
@@ -2164,10 +2264,7 @@ void setGpioPinsMessagePort(Bb * buf, BbBlock msg , uint32_t i0, uint16_t port){
 	setBbUint16(buf, msg, i, port);
 }
 /**
- * A function to initialize a Port Pins
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Port Sequence
  */
 void initGpioPinsMessagePort(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -2180,10 +2277,7 @@ void initGpioPinsMessagePort(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Port Pins
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Port Sequence
  */
 uint32_t getGpioPinsMessagePortSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -2195,11 +2289,183 @@ uint32_t getGpioPinsMessagePortSequenceLength(Bb * buf, BbBlock msg){
 	return getBbSequenceLength(buf, msg, i);
 }
 /**
+ * Adds a I2c Transaction Message to the end of the current buffer
+ * A message to define an I2C transaction to be sent out
+ * @param buf - the message buffer to add the message to
+ * @param i2cDev - The I2C device for the I2C transaction
+ * @param i2cAddr
+ * @param numTxBytes
+ * @param numRxBytes
+ * @param transactionId - Unique ID for the transaction
+ * @returns - the index of the new message.
+ */
+BbBlock addI2cTransactionMessage(Bb * buf, I2cDevBbEnum i2cDev, uint8_t i2cAddr, uint16_t numTxBytes, uint16_t numRxBytes, int32_t transactionId){
+	BbBlock msg = buf->length;
+	//Extend buffer to include the main message body before writing it
+	buf->length = msg + I2C_TRANSACTION_MESSAGE_LENGTH;
+	setBbUint32(buf, msg, I2C_TRANSACTION_MESSAGE_MODULE_MESSAGE_KEY_INDEX, I2C_TRANSACTION_MESSAGE_MODULE_MESSAGE_KEY);
+	setBbUint16(buf, msg, I2C_TRANSACTION_MESSAGE_LENGTH_INDEX, I2C_TRANSACTION_MESSAGE_LENGTH/4);//length field is measured in 4-byte words
+	setBbUint8(buf, msg, I2C_TRANSACTION_MESSAGE_MAX_ORDINAL_INDEX, I2C_TRANSACTION_MESSAGE_MAX_ORDINAL);
+	setBbUint8(buf, msg, I2C_TRANSACTION_MESSAGE_I_2C_DEV_INDEX, i2cDev);
+	setBbUint8(buf, msg, I2C_TRANSACTION_MESSAGE_I_2C_ADDR_INDEX, i2cAddr);
+	setBbUint16(buf, msg, I2C_TRANSACTION_MESSAGE_NUM_TX_BYTES_INDEX, numTxBytes);
+	setBbUint16(buf, msg, I2C_TRANSACTION_MESSAGE_NUM_RX_BYTES_INDEX, numRxBytes);
+	setBbUint32(buf, msg, I2C_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX, transactionId);
+	setBbUint16(buf, msg, I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX, BB_INVALID_BLOCK);//clear sequence header
+	return msg;
+}
+/**
+ * Tests if the current message has no fields present.
+ * A message to define an I2C transaction to be sent out
+ */
+bool isI2cTransactionMessageEmpty(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
+}
+/**
+ * Tests if the current message has all defined fields present.
+ * A message to define an I2C transaction to be sent out
+ */
+bool isI2cTransactionMessageFull(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) >= I2C_TRANSACTION_MESSAGE_MAX_ORDINAL;
+}
+/**
+ * A getter for the i2cDev field
+ * The I2C device for the I2C transaction
+ */
+I2cDevBbEnum getI2cTransactionMessageI2cDev(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_I_2C_DEV_INDEX;
+	return getBbUint8(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the i2cDev field
+ * The I2C device for the I2C transaction
+ */
+bool isI2cTransactionMessageI2cDevPresent(Bb * buf, BbBlock msg ){
+	return I2C_TRANSACTION_MESSAGE_I_2C_DEV_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the i2cAddr field
+ */
+uint8_t getI2cTransactionMessageI2cAddr(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_I_2C_ADDR_INDEX;
+	return getBbUint8(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the i2cAddr field
+ */
+bool isI2cTransactionMessageI2cAddrPresent(Bb * buf, BbBlock msg ){
+	return I2C_TRANSACTION_MESSAGE_I_2C_ADDR_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the numTxBytes field
+ */
+uint16_t getI2cTransactionMessageNumTxBytes(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_NUM_TX_BYTES_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the numTxBytes field
+ */
+bool isI2cTransactionMessageNumTxBytesPresent(Bb * buf, BbBlock msg ){
+	return I2C_TRANSACTION_MESSAGE_NUM_TX_BYTES_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the numRxBytes field
+ */
+uint16_t getI2cTransactionMessageNumRxBytes(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_NUM_RX_BYTES_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the numRxBytes field
+ */
+bool isI2cTransactionMessageNumRxBytesPresent(Bb * buf, BbBlock msg ){
+	return I2C_TRANSACTION_MESSAGE_NUM_RX_BYTES_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the transactionId field
+ * Unique ID for the transaction
+ */
+int32_t getI2cTransactionMessageTransactionId(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX;
+	return getBbUint32(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the transactionId field
+ * Unique ID for the transaction
+ */
+bool isI2cTransactionMessageTransactionIdPresent(Bb * buf, BbBlock msg ){
+	return I2C_TRANSACTION_MESSAGE_TRANSACTION_ID_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the transactionData field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of transactionData sequence.
+ * Data to send
+ */
+uint32_t getI2cTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_INDEX;
+	return getBbUint32(buf, msg, i);
+}
+/**
+ * A setter for the transactionData field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of transactionData sequence.
+ * @param transactionData
+ * Data to send
+ */
+void setI2cTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_t i0, uint32_t transactionData){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint32(buf, msg, i, transactionData);
+}
+/**
+ * A function to initialize a Transaction Data Sequence
+ * Data to send
+ */
+void initI2cTransactionMessageTransactionData(Bb * buf, BbBlock msg, uint32_t n){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	uint32_t bs = I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
+	initBbSequence(buf, msg, i, bs, n);
+}
+/**
+ * Gets the defined length of a sequence Transaction Data Sequence
+ * Data to send
+ */
+uint32_t getI2cTransactionMessageTransactionDataSequenceLength(Bb * buf, BbBlock msg){
+	uint16_t i = 0;
+	i += I2C_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	return getBbSequenceLength(buf, msg, i);
+}
+/**
  * Adds a Id Message to the end of the current buffer
  * A message to convey the unique ID of this devices
  * @param buf - the message buffer to add the message to
  * @param id - the id of this device
- * this is unique.
  * @returns - the index of the new message.
  */
 BbBlock addIdMessage(Bb * buf, uint32_t id){
@@ -2230,8 +2496,6 @@ bool isIdMessageFull(Bb * buf, BbBlock msg){
  * A getter for the id field
  * the id of this device
  * this is unique.
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getIdMessageId(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2247,6 +2511,647 @@ bool isIdMessageIdPresent(Bb * buf, BbBlock msg ){
 	return ID_MESSAGE_ID_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
+ * Adds a Manifest Part Message to the end of the current buffer
+ * Self-describing list of builder/parser/peripheral/variable entries.
+* Sent as multiple parts; reassembled by the host using
+* partIndex/totalParts.
+ * @param buf - the message buffer to add the message to
+ * @param partIndex - 0-based
+ * @param totalParts
+ * @param manifestCrc - matches ManifestSummaryMessage.manifestCrc
+ * @returns - the index of the new message.
+ */
+BbBlock addManifestPartMessage(Bb * buf, uint16_t partIndex, uint16_t totalParts, uint32_t manifestCrc){
+	BbBlock msg = buf->length;
+	//Extend buffer to include the main message body before writing it
+	buf->length = msg + MANIFEST_PART_MESSAGE_LENGTH;
+	setBbUint32(buf, msg, MANIFEST_PART_MESSAGE_MODULE_MESSAGE_KEY_INDEX, MANIFEST_PART_MESSAGE_MODULE_MESSAGE_KEY);
+	setBbUint16(buf, msg, MANIFEST_PART_MESSAGE_LENGTH_INDEX, MANIFEST_PART_MESSAGE_LENGTH/4);//length field is measured in 4-byte words
+	setBbUint8(buf, msg, MANIFEST_PART_MESSAGE_MAX_ORDINAL_INDEX, MANIFEST_PART_MESSAGE_MAX_ORDINAL);
+	setBbUint16(buf, msg, MANIFEST_PART_MESSAGE_PART_INDEX_INDEX, partIndex);
+	setBbUint16(buf, msg, MANIFEST_PART_MESSAGE_TOTAL_PARTS_INDEX, totalParts);
+	setBbUint32(buf, msg, MANIFEST_PART_MESSAGE_MANIFEST_CRC_INDEX, manifestCrc);
+	setBbUint16(buf, msg, MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX, BB_INVALID_BLOCK);//clear sequence header
+	return msg;
+}
+/**
+ * Tests if the current message has no fields present.
+ * Self-describing list of builder/parser/peripheral/variable entries.
+* Sent as multiple parts; reassembled by the host using
+* partIndex/totalParts.
+ */
+bool isManifestPartMessageEmpty(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
+}
+/**
+ * Tests if the current message has all defined fields present.
+ * Self-describing list of builder/parser/peripheral/variable entries.
+* Sent as multiple parts; reassembled by the host using
+* partIndex/totalParts.
+ */
+bool isManifestPartMessageFull(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) >= MANIFEST_PART_MESSAGE_MAX_ORDINAL;
+}
+/**
+ * A getter for the partIndex field
+ * 0-based
+ */
+uint16_t getManifestPartMessagePartIndex(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_PART_INDEX_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the partIndex field
+ * 0-based
+ */
+bool isManifestPartMessagePartIndexPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_PART_MESSAGE_PART_INDEX_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the totalParts field
+ */
+uint16_t getManifestPartMessageTotalParts(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_TOTAL_PARTS_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the totalParts field
+ */
+bool isManifestPartMessageTotalPartsPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_PART_MESSAGE_TOTAL_PARTS_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the manifestCrc field
+ * matches ManifestSummaryMessage.manifestCrc
+ */
+uint32_t getManifestPartMessageManifestCrc(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_MANIFEST_CRC_INDEX;
+	return getBbUint32(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the manifestCrc field
+ * matches ManifestSummaryMessage.manifestCrc
+ */
+bool isManifestPartMessageManifestCrcPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_PART_MESSAGE_MANIFEST_CRC_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the kind field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ */
+ManifestEntryKindEnum getManifestPartMessageEntriesKind(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_KIND_INDEX;
+	return getBbUint8(buf, msg, i);
+}
+/**
+ * A setter for the kind field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param kind
+ */
+void setManifestPartMessageEntriesKind(Bb * buf, BbBlock msg , uint32_t i0, ManifestEntryKindEnum kind){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_KIND_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint8(buf, msg, i, kind);
+}
+/**
+ * A getter for the moduleKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * for builder/parser
+ */
+uint16_t getManifestPartMessageEntriesModuleKey(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MODULE_KEY_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * A setter for the moduleKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param moduleKey
+ * for builder/parser
+ */
+void setManifestPartMessageEntriesModuleKey(Bb * buf, BbBlock msg , uint32_t i0, uint16_t moduleKey){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MODULE_KEY_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint16(buf, msg, i, moduleKey);
+}
+/**
+ * A getter for the messageKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * for builder/parser
+ */
+uint16_t getManifestPartMessageEntriesMessageKey(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MESSAGE_KEY_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * A setter for the messageKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param messageKey
+ * for builder/parser
+ */
+void setManifestPartMessageEntriesMessageKey(Bb * buf, BbBlock msg , uint32_t i0, uint16_t messageKey){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MESSAGE_KEY_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint16(buf, msg, i, messageKey);
+}
+/**
+ * A getter for the responseKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * for parser; 0 = no response
+ */
+uint16_t getManifestPartMessageEntriesResponseKey(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_RESPONSE_KEY_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * A setter for the responseKey field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param responseKey
+ * for parser; 0 = no response
+ */
+void setManifestPartMessageEntriesResponseKey(Bb * buf, BbBlock msg , uint32_t i0, uint16_t responseKey){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_RESPONSE_KEY_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint16(buf, msg, i, responseKey);
+}
+/**
+ * A getter for the expectedHz field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * for builder; 0 = unknown
+ */
+uint16_t getManifestPartMessageEntriesExpectedHz(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_EXPECTED_HZ_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * A setter for the expectedHz field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param expectedHz
+ * for builder; 0 = unknown
+ */
+void setManifestPartMessageEntriesExpectedHz(Bb * buf, BbBlock msg , uint32_t i0, uint16_t expectedHz){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_EXPECTED_HZ_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint16(buf, msg, i, expectedHz);
+}
+/**
+ * A getter for the peripheralId field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * links variable/builder/parser to peripheral
+ */
+uint16_t getManifestPartMessageEntriesPeripheralId(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PERIPHERAL_ID_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * A setter for the peripheralId field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param peripheralId
+ * links variable/builder/parser to peripheral
+ */
+void setManifestPartMessageEntriesPeripheralId(Bb * buf, BbBlock msg , uint32_t i0, uint16_t peripheralId){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PERIPHERAL_ID_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint16(buf, msg, i, peripheralId);
+}
+/**
+ * A getter for the varFlags field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * ManifestVarFlags bitfield
+ */
+uint8_t getManifestPartMessageEntriesVarFlags(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_VAR_FLAGS_INDEX;
+	return getBbUint8(buf, msg, i);
+}
+/**
+ * A setter for the varFlags field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param varFlags
+ * ManifestVarFlags bitfield
+ */
+void setManifestPartMessageEntriesVarFlags(Bb * buf, BbBlock msg , uint32_t i0, uint8_t varFlags){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_VAR_FLAGS_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbUint8(buf, msg, i, varFlags);
+}
+/**
+ * A getter for the name field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * peripheral / variable / identity-attribute display name
+ */
+uint32_t getManifestPartMessageEntriesName(Bb * buf, BbBlock msg , uint32_t i0, char * dest){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_NAME_INDEX;
+	return copyBbStringFromMessage(buf, msg, i, dest, 64);
+}
+/**
+ * A setter for the name field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param name
+ * peripheral / variable / identity-attribute display name
+ */
+uint32_t setManifestPartMessageEntriesName(Bb * buf, BbBlock msg , uint32_t i0, char * name){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_NAME_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	return copyBbStringToMessage(buf, msg, i, name, 64);
+}
+/**
+ * A getter for the unit field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * variable unit ("m", "deg/s", ...)
+ */
+uint32_t getManifestPartMessageEntriesUnit(Bb * buf, BbBlock msg , uint32_t i0, char * dest){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_UNIT_INDEX;
+	return copyBbStringFromMessage(buf, msg, i, dest, 16);
+}
+/**
+ * A setter for the unit field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param unit
+ * variable unit ("m", "deg/s", ...)
+ */
+uint32_t setManifestPartMessageEntriesUnit(Bb * buf, BbBlock msg , uint32_t i0, char * unit){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_UNIT_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	return copyBbStringToMessage(buf, msg, i, unit, 16);
+}
+/**
+ * A getter for the minValue field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ */
+float getManifestPartMessageEntriesMinValue(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MIN_VALUE_INDEX;
+	return getBbFloat32(buf, msg, i);
+}
+/**
+ * A setter for the minValue field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param minValue
+ */
+void setManifestPartMessageEntriesMinValue(Bb * buf, BbBlock msg , uint32_t i0, float minValue){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MIN_VALUE_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbFloat32(buf, msg, i, minValue);
+}
+/**
+ * A getter for the maxValue field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ */
+float getManifestPartMessageEntriesMaxValue(Bb * buf, BbBlock msg , uint32_t i0){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MAX_VALUE_INDEX;
+	return getBbFloat32(buf, msg, i);
+}
+/**
+ * A setter for the maxValue field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param maxValue
+ */
+void setManifestPartMessageEntriesMaxValue(Bb * buf, BbBlock msg , uint32_t i0, float maxValue){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_MAX_VALUE_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	setBbFloat32(buf, msg, i, maxValue);
+}
+/**
+ * A getter for the typeRef field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * for variables: typedef name or primitive
+ */
+uint32_t getManifestPartMessageEntriesTypeRef(Bb * buf, BbBlock msg , uint32_t i0, char * dest){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_TYPE_REF_INDEX;
+	return copyBbStringFromMessage(buf, msg, i, dest, 32);
+}
+/**
+ * A setter for the typeRef field
+ * @param buf - the message buffer to add the message to
+ * @param msg - the index of the start of the message
+ * @param i0 - index of entries sequence.
+ * @param typeRef
+ * for variables: typedef name or primitive
+ */
+uint32_t setManifestPartMessageEntriesTypeRef(Bb * buf, BbBlock msg , uint32_t i0, char * typeRef){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	i = getBbSequenceElementIndex(buf, msg, i, i0);
+	i += MANIFEST_PART_MESSAGE_ENTRIES_TYPE_REF_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	return copyBbStringToMessage(buf, msg, i, typeRef, 32);
+}
+/**
+ * A function to initialize a Entries Sequence
+ */
+void initManifestPartMessageEntries(Bb * buf, BbBlock msg, uint32_t n){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	uint32_t bs = MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_SEQUENCE_ELEMENT_BYTE_COUNT; //the 4 is to account for the length field that precedes the sequence data
+	initBbSequence(buf, msg, i, bs, n);
+}
+/**
+ * Gets the defined length of a sequence Entries Sequence
+ */
+uint32_t getManifestPartMessageEntriesSequenceLength(Bb * buf, BbBlock msg){
+	uint16_t i = 0;
+	i += MANIFEST_PART_MESSAGE_ENTRIES_PLACEHOLDER_INDEX;
+	if(isBbBlockInvalid(i)){
+		return 0;//bail because a sequence was not initialized
+	}
+	//i is now the index of this sequence field header
+	return getBbSequenceLength(buf, msg, i);
+}
+/**
+ * Adds a Manifest Summary Message to the end of the current buffer
+ * A bidirectional handshake message. Host sends an empty placeholder to
+* request a manifest summary; device replies with counts + crc + version.
+ * @param buf - the message buffer to add the message to
+ * @param schemaVersion - bump on breaking manifest format changes
+ * @param manifestCrc - crc32 of the full assembled manifest bytes
+ * @param totalParts - how many ManifestPart payloads to expect
+ * @param builderCount
+ * @param parserCount
+ * @param peripheralCount
+ * @param variableCount
+ * @returns - the index of the new message.
+ */
+BbBlock addManifestSummaryMessage(Bb * buf, uint16_t schemaVersion, uint32_t manifestCrc, uint16_t totalParts, uint16_t builderCount, uint16_t parserCount, uint16_t peripheralCount, uint16_t variableCount){
+	BbBlock msg = buf->length;
+	//Extend buffer to include the main message body before writing it
+	buf->length = msg + MANIFEST_SUMMARY_MESSAGE_LENGTH;
+	setBbUint32(buf, msg, MANIFEST_SUMMARY_MESSAGE_MODULE_MESSAGE_KEY_INDEX, MANIFEST_SUMMARY_MESSAGE_MODULE_MESSAGE_KEY);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_LENGTH_INDEX, MANIFEST_SUMMARY_MESSAGE_LENGTH/4);//length field is measured in 4-byte words
+	setBbUint8(buf, msg, MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL_INDEX, MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_SCHEMA_VERSION_INDEX, schemaVersion);
+	setBbUint32(buf, msg, MANIFEST_SUMMARY_MESSAGE_MANIFEST_CRC_INDEX, manifestCrc);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_TOTAL_PARTS_INDEX, totalParts);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_BUILDER_COUNT_INDEX, builderCount);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_PARSER_COUNT_INDEX, parserCount);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_PERIPHERAL_COUNT_INDEX, peripheralCount);
+	setBbUint16(buf, msg, MANIFEST_SUMMARY_MESSAGE_VARIABLE_COUNT_INDEX, variableCount);
+	return msg;
+}
+/**
+ * Tests if the current message has no fields present.
+ * A bidirectional handshake message. Host sends an empty placeholder to
+* request a manifest summary; device replies with counts + crc + version.
+ */
+bool isManifestSummaryMessageEmpty(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
+}
+/**
+ * Tests if the current message has all defined fields present.
+ * A bidirectional handshake message. Host sends an empty placeholder to
+* request a manifest summary; device replies with counts + crc + version.
+ */
+bool isManifestSummaryMessageFull(Bb * buf, BbBlock msg){
+	return getBbMessageMaxOrdinal(buf, msg) >= MANIFEST_SUMMARY_MESSAGE_MAX_ORDINAL;
+}
+/**
+ * A getter for the schemaVersion field
+ * bump on breaking manifest format changes
+ */
+uint16_t getManifestSummaryMessageSchemaVersion(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_SCHEMA_VERSION_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the schemaVersion field
+ * bump on breaking manifest format changes
+ */
+bool isManifestSummaryMessageSchemaVersionPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_SCHEMA_VERSION_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the manifestCrc field
+ * crc32 of the full assembled manifest bytes
+ */
+uint32_t getManifestSummaryMessageManifestCrc(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_MANIFEST_CRC_INDEX;
+	return getBbUint32(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the manifestCrc field
+ * crc32 of the full assembled manifest bytes
+ */
+bool isManifestSummaryMessageManifestCrcPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_MANIFEST_CRC_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the totalParts field
+ * how many ManifestPart payloads to expect
+ */
+uint16_t getManifestSummaryMessageTotalParts(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_TOTAL_PARTS_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the totalParts field
+ * how many ManifestPart payloads to expect
+ */
+bool isManifestSummaryMessageTotalPartsPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_TOTAL_PARTS_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the builderCount field
+ */
+uint16_t getManifestSummaryMessageBuilderCount(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_BUILDER_COUNT_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the builderCount field
+ */
+bool isManifestSummaryMessageBuilderCountPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_BUILDER_COUNT_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the parserCount field
+ */
+uint16_t getManifestSummaryMessageParserCount(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_PARSER_COUNT_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the parserCount field
+ */
+bool isManifestSummaryMessageParserCountPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_PARSER_COUNT_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the peripheralCount field
+ */
+uint16_t getManifestSummaryMessagePeripheralCount(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_PERIPHERAL_COUNT_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the peripheralCount field
+ */
+bool isManifestSummaryMessagePeripheralCountPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_PERIPHERAL_COUNT_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
+ * A getter for the variableCount field
+ */
+uint16_t getManifestSummaryMessageVariableCount(Bb * buf, BbBlock msg ){
+	uint16_t i = 0;
+	i += MANIFEST_SUMMARY_MESSAGE_VARIABLE_COUNT_INDEX;
+	return getBbUint16(buf, msg, i);
+}
+/**
+ * Tests if the current message containts the variableCount field
+ */
+bool isManifestSummaryMessageVariableCountPresent(Bb * buf, BbBlock msg ){
+	return MANIFEST_SUMMARY_MESSAGE_VARIABLE_COUNT_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
+}
+/**
  * Adds a Oscope Config Message to the end of the current buffer
  * A message to convey setup parameters for the oscope module
  * @param buf - the message buffer to add the message to
@@ -2254,7 +3159,7 @@ bool isIdMessageIdPresent(Bb * buf, BbBlock msg ){
  * @param triggerSource - a sinksource that the trigger is derived from
  * @param threshold - the threshold measurement for the trigger
  * @param holdoff - the delay before triggering again
- * @param trigPos
+ * @param trigPos - indicates how much of series will be ahead of the trigger.
  * @param risingNotFalling - triggers on rising edge of trigger if true, else falling
  * @returns - the index of the new message.
  */
@@ -2290,8 +3195,6 @@ bool isOscopeConfigMessageFull(Bb * buf, BbBlock msg){
 /**
  * A getter for the period field
  * the sample period in seconds of the oscope
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getOscopeConfigMessagePeriod(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2308,8 +3211,6 @@ bool isOscopeConfigMessagePeriodPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the triggerSource field
  * a sinksource that the trigger is derived from
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint8_t getOscopeConfigMessageTriggerSource(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2326,8 +3227,6 @@ bool isOscopeConfigMessageTriggerSourcePresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the threshold field
  * the threshold measurement for the trigger
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getOscopeConfigMessageThreshold(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2344,8 +3243,6 @@ bool isOscopeConfigMessageThresholdPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the holdoff field
  * the delay before triggering again
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getOscopeConfigMessageHoldoff(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2361,8 +3258,7 @@ bool isOscopeConfigMessageHoldoffPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the trigPos field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * indicates how much of series will be ahead of the trigger.
  */
 TriggerPosEnum getOscopeConfigMessageTrigPos(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2371,6 +3267,7 @@ TriggerPosEnum getOscopeConfigMessageTrigPos(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the trigPos field
+ * indicates how much of series will be ahead of the trigger.
  */
 bool isOscopeConfigMessageTrigPosPresent(Bb * buf, BbBlock msg ){
 	return OSCOPE_CONFIG_MESSAGE_TRIG_POS_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
@@ -2378,8 +3275,6 @@ bool isOscopeConfigMessageTrigPosPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the risingNotFalling field
  * triggers on rising edge of trigger if true, else falling
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 bool isOscopeConfigMessageRisingNotFalling(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2438,8 +3333,6 @@ bool isOscopeDataMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the channel field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint8_t getOscopeDataMessageChannel(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2454,8 +3347,6 @@ bool isOscopeDataMessageChannelPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the captureId field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getOscopeDataMessageCaptureId(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2470,8 +3361,6 @@ bool isOscopeDataMessageCaptureIdPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the gain field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getOscopeDataMessageGain(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2486,8 +3375,6 @@ bool isOscopeDataMessageGainPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the offset field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getOscopeDataMessageOffset(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2503,8 +3390,6 @@ bool isOscopeDataMessageOffsetPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the source field
  * sink-source that data is captured from
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint8_t getOscopeDataMessageSource(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2524,12 +3409,12 @@ bool isOscopeDataMessageSourcePresent(Bb * buf, BbBlock msg ){
  * @param msg - the index of the start of the message
  * @param i0 - index of data sequence.
  */
-int8_t getOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0){
+uint8_t getOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
 	i += OSCOPE_DATA_MESSAGE_DATA_PLACEHOLDER_INDEX;
 	i = getBbSequenceElementIndex(buf, msg, i, i0);
 	i += OSCOPE_DATA_MESSAGE_DATA_INDEX;
-	return getBbInt8(buf, msg, i);
+	return getBbUint8(buf, msg, i);
 }
 /**
  * A setter for the data field
@@ -2538,7 +3423,7 @@ int8_t getOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0){
  * @param i0 - index of data sequence.
  * @param data
  */
-void setOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0, int8_t data){
+void setOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0, uint8_t data){
 	uint16_t i = 0;
 	i += OSCOPE_DATA_MESSAGE_DATA_PLACEHOLDER_INDEX;
 	i = getBbSequenceElementIndex(buf, msg, i, i0);
@@ -2546,13 +3431,10 @@ void setOscopeDataMessageData(Bb * buf, BbBlock msg , uint32_t i0, int8_t data){
 	if(isBbBlockInvalid(i)){
 		return;//bail because a sequence was not initialized
 	}
-	setBbInt8(buf, msg, i, data);
+	setBbUint8(buf, msg, i, data);
 }
 /**
- * A function to initialize a Oscope Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Data Sequence
  */
 void initOscopeDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -2565,10 +3447,7 @@ void initOscopeDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Oscope Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Data Sequence
  */
 uint32_t getOscopeDataMessageDataSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -2581,16 +3460,15 @@ uint32_t getOscopeDataMessageDataSequenceLength(Bb * buf, BbBlock msg){
 }
 /**
  * Adds a Spi Transaction Message to the end of the current buffer
- *  A message to define an SPI transaction to be sent out
+ * A message to define an SPI transaction to be sent out
  * @param buf - the message buffer to add the message to
- * @param spiDev
- * @param csPin - an enum to specify a port pin
- * this is constructed with the top nibble representing the port and the bottom nibble the pin number
- * @param baudDiv
- * @param clockSpec
- * @param numBytes -  The number of bytes contained in this SPI transaction
- * @param deAssertCs -  If we want to de-assert CS at the end of this SPI transaction
- * @param transactionId -  Unique ID for the transaction
+ * @param spiDev - The SPI device for the SPI transaction
+ * @param csPin - The CS pin and port for the SPI transaction
+ * @param baudDiv - The baud rate division for the SPI transaction
+ * @param clockSpec - The clock polarity and phase of the SPI transaction
+ * @param numBytes - The number of bytes contained in this SPI transaction
+ * @param deAssertCs - If we want to de-assert CS at the end of this SPI transaction
+ * @param transactionId - Unique ID for the transaction
  * @returns - the index of the new message.
  */
 BbBlock addSpiTransactionMessage(Bb * buf, SpiDevBbEnum spiDev, PortPinEnum csPin, BaudDivBbEnum baudDiv, ClockSpecBbEnum clockSpec, uint16_t numBytes, bool deAssertCs, int32_t transactionId){
@@ -2606,28 +3484,27 @@ BbBlock addSpiTransactionMessage(Bb * buf, SpiDevBbEnum spiDev, PortPinEnum csPi
 	setBbUint8(buf, msg, SPI_TRANSACTION_MESSAGE_CLOCK_SPEC_INDEX, clockSpec);
 	setBbUint16(buf, msg, SPI_TRANSACTION_MESSAGE_NUM_BYTES_INDEX, numBytes);
 	setBbBool(buf, msg, SPI_TRANSACTION_MESSAGE_DE_ASSERT_CS_INDEX, SPI_TRANSACTION_MESSAGE_DE_ASSERT_CS_MASK, deAssertCs);
-	setBbInt32(buf, msg, SPI_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX, transactionId);
+	setBbUint32(buf, msg, SPI_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX, transactionId);
 	setBbUint16(buf, msg, SPI_TRANSACTION_MESSAGE_TRANSACTION_DATA_PLACEHOLDER_INDEX, BB_INVALID_BLOCK);//clear sequence header
 	return msg;
 }
 /**
  * Tests if the current message has no fields present.
- *  A message to define an SPI transaction to be sent out
+ * A message to define an SPI transaction to be sent out
  */
 bool isSpiTransactionMessageEmpty(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
 }
 /**
  * Tests if the current message has all defined fields present.
- *  A message to define an SPI transaction to be sent out
+ * A message to define an SPI transaction to be sent out
  */
 bool isSpiTransactionMessageFull(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) >= SPI_TRANSACTION_MESSAGE_MAX_ORDINAL;
 }
 /**
  * A getter for the spiDev field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * The SPI device for the SPI transaction
  */
 SpiDevBbEnum getSpiTransactionMessageSpiDev(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2636,16 +3513,14 @@ SpiDevBbEnum getSpiTransactionMessageSpiDev(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the spiDev field
+ * The SPI device for the SPI transaction
  */
 bool isSpiTransactionMessageSpiDevPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_SPI_DEV_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the csPin field
- * an enum to specify a port pin
- * this is constructed with the top nibble representing the port and the bottom nibble the pin number
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * The CS pin and port for the SPI transaction
  */
 PortPinEnum getSpiTransactionMessageCsPin(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2654,16 +3529,14 @@ PortPinEnum getSpiTransactionMessageCsPin(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the csPin field
- * an enum to specify a port pin
- * this is constructed with the top nibble representing the port and the bottom nibble the pin number
+ * The CS pin and port for the SPI transaction
  */
 bool isSpiTransactionMessageCsPinPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_CS_PIN_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the baudDiv field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * The baud rate division for the SPI transaction
  */
 BaudDivBbEnum getSpiTransactionMessageBaudDiv(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2672,14 +3545,14 @@ BaudDivBbEnum getSpiTransactionMessageBaudDiv(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the baudDiv field
+ * The baud rate division for the SPI transaction
  */
 bool isSpiTransactionMessageBaudDivPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_BAUD_DIV_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the clockSpec field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * The clock polarity and phase of the SPI transaction
  */
 ClockSpecBbEnum getSpiTransactionMessageClockSpec(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2688,15 +3561,14 @@ ClockSpecBbEnum getSpiTransactionMessageClockSpec(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the clockSpec field
+ * The clock polarity and phase of the SPI transaction
  */
 bool isSpiTransactionMessageClockSpecPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_CLOCK_SPEC_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the numBytes field
- *  The number of bytes contained in this SPI transaction
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * The number of bytes contained in this SPI transaction
  */
 uint16_t getSpiTransactionMessageNumBytes(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2705,16 +3577,14 @@ uint16_t getSpiTransactionMessageNumBytes(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the numBytes field
- *  The number of bytes contained in this SPI transaction
+ * The number of bytes contained in this SPI transaction
  */
 bool isSpiTransactionMessageNumBytesPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_NUM_BYTES_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the deAssertCs field
- *  If we want to de-assert CS at the end of this SPI transaction
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * If we want to de-assert CS at the end of this SPI transaction
  */
 bool isSpiTransactionMessageDeAssertCs(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -2723,25 +3593,23 @@ bool isSpiTransactionMessageDeAssertCs(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the deAssertCs field
- *  If we want to de-assert CS at the end of this SPI transaction
+ * If we want to de-assert CS at the end of this SPI transaction
  */
 bool isSpiTransactionMessageDeAssertCsPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_DE_ASSERT_CS_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the transactionId field
- *  Unique ID for the transaction
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
+ * Unique ID for the transaction
  */
 int32_t getSpiTransactionMessageTransactionId(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
 	i += SPI_TRANSACTION_MESSAGE_TRANSACTION_ID_INDEX;
-	return getBbInt32(buf, msg, i);
+	return getBbUint32(buf, msg, i);
 }
 /**
  * Tests if the current message containts the transactionId field
- *  Unique ID for the transaction
+ * Unique ID for the transaction
  */
 bool isSpiTransactionMessageTransactionIdPresent(Bb * buf, BbBlock msg ){
 	return SPI_TRANSACTION_MESSAGE_TRANSACTION_ID_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
@@ -2751,6 +3619,7 @@ bool isSpiTransactionMessageTransactionIdPresent(Bb * buf, BbBlock msg ){
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of transactionData sequence.
+ * Data for the transaction
  */
 uint32_t getSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2765,6 +3634,7 @@ uint32_t getSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_
  * @param msg - the index of the start of the message
  * @param i0 - index of transactionData sequence.
  * @param transactionData
+ * Data for the transaction
  */
 void setSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_t i0, uint32_t transactionData){
 	uint16_t i = 0;
@@ -2777,10 +3647,8 @@ void setSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg , uint32_t i0
 	setBbUint32(buf, msg, i, transactionData);
 }
 /**
- * A function to initialize a Spi Transaction Data
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Transaction Data Sequence
+ * Data for the transaction
  */
 void initSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -2793,10 +3661,8 @@ void initSpiTransactionMessageTransactionData(Bb * buf, BbBlock msg, uint32_t n)
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Spi Transaction Data
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Transaction Data Sequence
+ * Data for the transaction
  */
 uint32_t getSpiTransactionMessageTransactionDataSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -2839,10 +3705,10 @@ bool isThermistorConfigMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the channel field
- * the thermistor channel
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the thermistor channel
  */
 uint8_t getThermistorConfigMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2853,11 +3719,11 @@ uint8_t getThermistorConfigMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t
 }
 /**
  * A setter for the channel field
- * the thermistor channel
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param channel - the thermistor channel
+ * @param channel
+ * the thermistor channel
  */
 void setThermistorConfigMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_t channel){
 	uint16_t i = 0;
@@ -2871,10 +3737,10 @@ void setThermistorConfigMessageConfigChannel(Bb * buf, BbBlock msg , uint32_t i0
 }
 /**
  * A getter for the enabled field
- * indicates that the channel is enabled
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * indicates that the channel is enabled
  */
 bool isThermistorConfigMessageConfigEnabled(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2885,11 +3751,11 @@ bool isThermistorConfigMessageConfigEnabled(Bb * buf, BbBlock msg , uint32_t i0)
 }
 /**
  * A setter for the enabled field
- * indicates that the channel is enabled
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param enabled - indicates that the channel is enabled
+ * @param enabled
+ * indicates that the channel is enabled
  */
 void setThermistorConfigMessageConfigEnabled(Bb * buf, BbBlock msg , uint32_t i0, bool enabled){
 	uint16_t i = 0;
@@ -2903,10 +3769,10 @@ void setThermistorConfigMessageConfigEnabled(Bb * buf, BbBlock msg , uint32_t i0
 }
 /**
  * A getter for the adcChannel field
- * the adc channel that is used as a source for the thermistor calculation
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the adc channel that is used as a source for the thermistor calculation
  */
 uint8_t getThermistorConfigMessageConfigAdcChannel(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2917,11 +3783,11 @@ uint8_t getThermistorConfigMessageConfigAdcChannel(Bb * buf, BbBlock msg , uint3
 }
 /**
  * A setter for the adcChannel field
- * the adc channel that is used as a source for the thermistor calculation
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param adcChannel - the adc channel that is used as a source for the thermistor calculation
+ * @param adcChannel
+ * the adc channel that is used as a source for the thermistor calculation
  */
 void setThermistorConfigMessageConfigAdcChannel(Bb * buf, BbBlock msg , uint32_t i0, uint8_t adcChannel){
 	uint16_t i = 0;
@@ -2935,10 +3801,10 @@ void setThermistorConfigMessageConfigAdcChannel(Bb * buf, BbBlock msg , uint32_t
 }
 /**
  * A getter for the c0 field
- * the 1st term parameter. If setting up with beta then c0 = 1/T0 - typically (1.0f/298.15f)     
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the 1st term parameter. If setting up with beta then c0 = 1/T0 - typically (1.0f/298.15f)
  */
 float getThermistorConfigMessageConfigC0(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2949,11 +3815,11 @@ float getThermistorConfigMessageConfigC0(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the c0 field
- * the 1st term parameter. If setting up with beta then c0 = 1/T0 - typically (1.0f/298.15f)     
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param c0 - the 1st term parameter. If setting up with beta then c0 = 1/T0 - typically (1.0f/298.15f)     
+ * @param c0
+ * the 1st term parameter. If setting up with beta then c0 = 1/T0 - typically (1.0f/298.15f)
  */
 void setThermistorConfigMessageConfigC0(Bb * buf, BbBlock msg , uint32_t i0, float c0){
 	uint16_t i = 0;
@@ -2967,10 +3833,10 @@ void setThermistorConfigMessageConfigC0(Bb * buf, BbBlock msg , uint32_t i0, flo
 }
 /**
  * A getter for the c1 field
- * the 2nd term parameter. If setting up with beta then c1 = 1/beta - typically (1.0f/3380.0f)   
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the 2nd term parameter. If setting up with beta then c1 = 1/beta - typically (1.0f/3380.0f)
  */
 float getThermistorConfigMessageConfigC1(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -2981,11 +3847,11 @@ float getThermistorConfigMessageConfigC1(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the c1 field
- * the 2nd term parameter. If setting up with beta then c1 = 1/beta - typically (1.0f/3380.0f)   
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param c1 - the 2nd term parameter. If setting up with beta then c1 = 1/beta - typically (1.0f/3380.0f)   
+ * @param c1
+ * the 2nd term parameter. If setting up with beta then c1 = 1/beta - typically (1.0f/3380.0f)
  */
 void setThermistorConfigMessageConfigC1(Bb * buf, BbBlock msg , uint32_t i0, float c1){
 	uint16_t i = 0;
@@ -2999,10 +3865,10 @@ void setThermistorConfigMessageConfigC1(Bb * buf, BbBlock msg , uint32_t i0, flo
 }
 /**
  * A getter for the c2 field
- * the 3rd term parameter. If setting up with beta then c2 = 0.0f                                
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the 3rd term parameter. If setting up with beta then c2 = 0.0f
  */
 float getThermistorConfigMessageConfigC2(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -3013,11 +3879,11 @@ float getThermistorConfigMessageConfigC2(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the c2 field
- * the 3rd term parameter. If setting up with beta then c2 = 0.0f                                
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param c2 - the 3rd term parameter. If setting up with beta then c2 = 0.0f                                
+ * @param c2
+ * the 3rd term parameter. If setting up with beta then c2 = 0.0f
  */
 void setThermistorConfigMessageConfigC2(Bb * buf, BbBlock msg , uint32_t i0, float c2){
 	uint16_t i = 0;
@@ -3031,10 +3897,10 @@ void setThermistorConfigMessageConfigC2(Bb * buf, BbBlock msg , uint32_t i0, flo
 }
 /**
  * A getter for the c3 field
- * the 4th term parameter. If setting up with beta then c3 = 0.0f                                
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
+ * the 4th term parameter. If setting up with beta then c3 = 0.0f
  */
 float getThermistorConfigMessageConfigC3(Bb * buf, BbBlock msg , uint32_t i0){
 	uint16_t i = 0;
@@ -3045,11 +3911,11 @@ float getThermistorConfigMessageConfigC3(Bb * buf, BbBlock msg , uint32_t i0){
 }
 /**
  * A setter for the c3 field
- * the 4th term parameter. If setting up with beta then c3 = 0.0f                                
  * @param buf - the message buffer to add the message to
  * @param msg - the index of the start of the message
  * @param i0 - index of config sequence.
- * @param c3 - the 4th term parameter. If setting up with beta then c3 = 0.0f                                
+ * @param c3
+ * the 4th term parameter. If setting up with beta then c3 = 0.0f
  */
 void setThermistorConfigMessageConfigC3(Bb * buf, BbBlock msg , uint32_t i0, float c3){
 	uint16_t i = 0;
@@ -3062,10 +3928,7 @@ void setThermistorConfigMessageConfigC3(Bb * buf, BbBlock msg , uint32_t i0, flo
 	setBbFloat32(buf, msg, i, c3);
 }
 /**
- * A function to initialize a Thermistor Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Config Sequence
  */
 void initThermistorConfigMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -3078,10 +3941,7 @@ void initThermistorConfigMessageConfig(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Thermistor Config Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Config Sequence
  */
 uint32_t getThermistorConfigMessageConfigSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -3183,10 +4043,7 @@ void setThermistorDataMessageDataData(Bb * buf, BbBlock msg , uint32_t i0, float
 	setBbFloat32(buf, msg, i, data);
 }
 /**
- * A function to initialize a Thermistor Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @param n - the number of elements of this sequence
+ * A function to initialize a Data Sequence
  */
 void initThermistorDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	uint16_t i = 0;
@@ -3199,10 +4056,7 @@ void initThermistorDataMessageData(Bb * buf, BbBlock msg, uint32_t n){
 	initBbSequence(buf, msg, i, bs, n);
 }
 /**
- * Gets the defined length of a sequence Thermistor Data Sequence
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
- * @return - the number of elements in the sequence
+ * Gets the defined length of a sequence Data Sequence
  */
 uint32_t getThermistorDataMessageDataSequenceLength(Bb * buf, BbBlock msg){
 	uint16_t i = 0;
@@ -3249,8 +4103,6 @@ bool isTimeMessageFull(Bb * buf, BbBlock msg){
 /**
  * A getter for the hostTime field
  * time in milliseconds from program start according to the bus controller
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getTimeMessageHostTime(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3267,8 +4119,6 @@ bool isTimeMessageHostTimePresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the localTime field
  * time in milliseconds from program start according to sender of this packet
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getTimeMessageLocalTime(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3288,7 +4138,7 @@ bool isTimeMessageLocalTimePresent(Bb * buf, BbBlock msg ){
  * @param buf - the message buffer to add the message to
  * @param firmwareVersion
  * @param hardwareRev
- * @param hardwareType - an enum to convey PCB type
+ * @param hardwareType
  * @param mcuType
  * @returns - the index of the new message.
  */
@@ -3321,8 +4171,6 @@ bool isVersionMessageFull(Bb * buf, BbBlock msg){
 }
 /**
  * A getter for the firmwareVersion field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint32_t getVersionMessageFirmwareVersion(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3337,8 +4185,6 @@ bool isVersionMessageFirmwareVersionPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the hardwareRev field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 uint8_t getVersionMessageHardwareRev(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3353,9 +4199,6 @@ bool isVersionMessageHardwareRevPresent(Bb * buf, BbBlock msg ){
 }
 /**
  * A getter for the hardwareType field
- * an enum to convey PCB type
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 HwTypeEnum getVersionMessageHardwareType(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3364,15 +4207,12 @@ HwTypeEnum getVersionMessageHardwareType(Bb * buf, BbBlock msg ){
 }
 /**
  * Tests if the current message containts the hardwareType field
- * an enum to convey PCB type
  */
 bool isVersionMessageHardwareTypePresent(Bb * buf, BbBlock msg ){
 	return VERSION_MESSAGE_HARDWARE_TYPE_ORDINAL <= (getBbMessageMaxOrdinal(buf, msg));
 }
 /**
  * A getter for the mcuType field
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 McuTypeEnum getVersionMessageMcuType(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3387,9 +4227,10 @@ bool isVersionMessageMcuTypePresent(Bb * buf, BbBlock msg ){
 }
 /**
  * Adds a Whos There Message to the end of the current buffer
- * a request by the bus controller to all devices that have not communicated successfully recently
- * the controller can specify the probability and timeframe that the peripherals will respond
- * the peripherals will respond with an idPayload
+ * 
+* a request by the bus controller to all devices that have not communicated successfully recently
+* the controller can specify the probability and timeframe that the peripherals will respond
+* the peripherals will respond with an idPayload
  * @param buf - the message buffer to add the message to
  * @param probability - the probability that the peripheral will respond. 1.0 is 100% probability, 0.0 is zero.
  * @param time - the time in seconds within which the device should respond.
@@ -3408,18 +4249,20 @@ BbBlock addWhosThereMessage(Bb * buf, float probability, float time){
 }
 /**
  * Tests if the current message has no fields present.
- * a request by the bus controller to all devices that have not communicated successfully recently
- * the controller can specify the probability and timeframe that the peripherals will respond
- * the peripherals will respond with an idPayload
+ * 
+* a request by the bus controller to all devices that have not communicated successfully recently
+* the controller can specify the probability and timeframe that the peripherals will respond
+* the peripherals will respond with an idPayload
  */
 bool isWhosThereMessageEmpty(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) <= 2;//will always be length and ordinal fields
 }
 /**
  * Tests if the current message has all defined fields present.
- * a request by the bus controller to all devices that have not communicated successfully recently
- * the controller can specify the probability and timeframe that the peripherals will respond
- * the peripherals will respond with an idPayload
+ * 
+* a request by the bus controller to all devices that have not communicated successfully recently
+* the controller can specify the probability and timeframe that the peripherals will respond
+* the peripherals will respond with an idPayload
  */
 bool isWhosThereMessageFull(Bb * buf, BbBlock msg){
 	return getBbMessageMaxOrdinal(buf, msg) >= WHOS_THERE_MESSAGE_MAX_ORDINAL;
@@ -3427,8 +4270,6 @@ bool isWhosThereMessageFull(Bb * buf, BbBlock msg){
 /**
  * A getter for the probability field
  * the probability that the peripheral will respond. 1.0 is 100% probability, 0.0 is zero.
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getWhosThereMessageProbability(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
@@ -3445,8 +4286,6 @@ bool isWhosThereMessageProbabilityPresent(Bb * buf, BbBlock msg ){
 /**
  * A getter for the time field
  * the time in seconds within which the device should respond.
- * @param buf - the message buffer to add the message to
- * @param msg - the index of the start of the message
  */
 float getWhosThereMessageTime(Bb * buf, BbBlock msg ){
 	uint16_t i = 0;
